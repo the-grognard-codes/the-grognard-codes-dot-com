@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grognard Codes — Software Engineering, AI Coding & Systems</title>
+  <meta name="description" content="Technical portfolio and engineering journal by The Grognard Codes. Exploring classical software architecture, local-first applications, and generative AI agent orchestration.">
+  <meta name="author" content="The Grognard Codes">
+  
+  <link rel="icon" type="image/png" href="assets/images/realmwise-app-icon-256.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="site-nav">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <span>The Grognard Codes</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#principles" class="nav-link">Principles</a></li>
+        <li>
+          <a href="https://github.com/the-grognard-codes" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="hero-grid">
+      
+      <div class="portrait-container">
+        <img src="assets/images/profile.jpg" alt="The Grognard Codes" class="portrait-avatar" width="190" height="190">
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-meta-tag">Engineering Lab & Journal</div>
+        <h1 class="hero-title">The <span>Grognard</span> Codes</h1>
+        <div class="hero-subtitle">Software Engineering, AI Coding & System Architecture</div>
+        
+        <p class="hero-bio">
+          Exploring the intersection of classical software engineering discipline and generative AI coding. These projects serve educational purposes and investigate how agentic workflows, multi-model delegation, and local-first architecture enhance production software development.
+        </p>
+
+        <div class="hero-tags">
+          <span class="hero-tag">System Architecture</span>
+          <span class="hero-tag">Agentic AI & Routing</span>
+          <span class="hero-tag">Local-First</span>
+          <span class="hero-tag">Flutter & Dart</span>
+          <span class="hero-tag">Java 21</span>
+          <span class="hero-tag">GCP Static Delivery</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#blog" class="btn btn-secondary">Read Technical Blog</a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Domain Ownership Verification Banner -->
+    <section class="section-wrapper" style="padding-top: 1.5rem; padding-bottom: 1.5rem;">
+      <div class="domain-notice">
+        <p class="domain-notice-text">
+          <strong>Domain Verification:</strong> This deployment serves as the public verification host and origin record for <code>thegrognardcodes.com</code>.
+        </p>
+        <span class="domain-code">thegrognardcodes.com</span>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section-wrapper" id="projects">
+      <div class="section-header">
+        <h2>Projects & Repositories</h2>
+        <p>A summary of active open-source projects, system refactors, and AI routing configurations.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- FEATURED PROJECT: Realmwise -->
+        <article class="project-card featured">
+          <div class="project-media">
+            <img src="assets/images/realmwise-splash.png" alt="Realmwise Splash" class="project-media-img" loading="lazy">
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon">
+                <img src="assets/images/realmwise-app-icon-256.png" alt="Realmwise Icon">
+              </div>
+              <div class="project-titles">
+                <h3>Realmwise</h3>
+                <div class="project-subtitle">Local-First Tabletop RPG Book Catalog</div>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              A local-first application for cataloging physical tabletop RPG book collections. Engineered to run completely offline on Android, Windows, and Linux desktops from a single shared Flutter codebase.
+            </p>
+
+            <ul class="project-highlights">
+              <li><strong>Local SQLite Core</strong>: Database created, managed, and restored locally without mandatory cloud accounts.</li>
+              <li><strong>Crash-Recovery Snapshots</strong>: Periodic database snapshots generated every 10 minutes during active use.</li>
+              <li><strong>Dual-Source Enrichment</strong>: ISBN lookup via OpenLibrary with prioritized RPGGeek taxonomy values.</li>
+              <li><strong>Multi-Cloud Sync Bundles</strong>: Conflict-aware sync via Google Drive (private <code>appDataFolder</code>), OneDrive, or Dropbox.</li>
+            </ul>
+
+            <div class="project-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Google Drive API</span>
+              <span class="tag">OpenLibrary</span>
+              <span class="tag">RPGGeek</span>
+              <span class="tag">Cross-Platform</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="#" class="project-action-link" data-post-id="post-realmwise">Read Architecture Notes →</a>
+              <a href="https://github.com/the-grognard-codes/realmwise" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn-sm">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: FumBBL Rebuild -->
+        <article class="project-card">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon code-icon">FB</div>
+              <div class="project-titles">
+                <h3>FumBBL Rebuild</h3>
+                <div class="project-subtitle">Java 8 → 21 Server Modernization & HTML5 Client</div>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              Replatforming the Fantasy Football Server/Client (FFB) powering <a href="https://fumbbl.com" target="_blank" rel="noopener noreferrer">FUMBBL</a>. Migrating a 20-year-old Java engine to modern standards while decoupling presentation from legacy desktop UI.
+            </p>
+
+            <ul class="project-highlights">
+              <li><strong>Server Architecture</strong>: Upgraded to Java 21 and Jetty 12 WebSocket server.</li>
+              <li><strong>HTML5 Browser Client</strong>: Browser client built with PixiJS for exhibition and match replay.</li>
+              <li><strong>Modular Core</strong>: Clear separation into <code>ffb-common</code>, <code>ffb-server</code>, and <code>ffb-client-logic</code>.</li>
+              <li><strong>Characterization Tests</strong>: Automated suites verifying strict rule parity against the legacy reference engine.</li>
+            </ul>
+
+            <div class="project-tags">
+              <span class="tag">Java 21</span>
+              <span class="tag">Jetty 12</span>
+              <span class="tag">PixiJS</span>
+              <span class="tag">WebSockets</span>
+              <span class="tag">PowerShell CI</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="#" class="project-action-link" data-post-id="post-fumbbl">Read Modernization Notes →</a>
+              <a href="https://github.com/the-grognard-codes/fumbbl-rebuild-chatgpt" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn-sm">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: The Grognards Agent Config -->
+        <article class="project-card">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon code-icon">AI</div>
+              <div class="project-titles">
+                <h3>The Grognards Agent Config</h3>
+                <div class="project-subtitle">Subagent Architecture & Token-Efficient Routing</div>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              Custom agent, subagent, and routing configurations for ChatGPT, Codex, and OpenCode. Focuses on bounded delegation and minimizing unnecessary token burn by routing tasks to specialized model tiers.
+            </p>
+
+            <table class="table-simple">
+              <thead>
+                <tr>
+                  <th>Role</th>
+                  <th>Model Tier</th>
+                  <th>Primary Scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>code-explorer</code></td>
+                  <td>Fast / Low Cost</td>
+                  <td>Read-only codebase discovery & structural mapping</td>
+                </tr>
+                <tr>
+                  <td><code>quick-implementer</code></td>
+                  <td>Fast / Low Cost</td>
+                  <td>Focused 1-2 file edits with unit checks</td>
+                </tr>
+                <tr>
+                  <td><code>implementer</code></td>
+                  <td>Mid Tier</td>
+                  <td>Feature implementation & test coverage</td>
+                </tr>
+                <tr>
+                  <td><code>code-validator</code></td>
+                  <td>Mini / Low Cost</td>
+                  <td>Read-only test execution, linting & type checks</td>
+                </tr>
+                <tr>
+                  <td><code>code-reviewer</code></td>
+                  <td>High Tier (Sol)</td>
+                  <td>Security, concurrency & public API auditing</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p style="font-size: 0.82rem; color: var(--color-text-muted); margin-bottom: 0.9rem;">
+              <em>Customized fork based on foundational work by <a href="https://github.com/nsEytgXm/subagents_configs" target="_blank" rel="noopener noreferrer">nsEytgXm/subagents_configs</a>.</em>
+            </p>
+
+            <div class="project-tags">
+              <span class="tag">Agentic AI</span>
+              <span class="tag">Routing Rules</span>
+              <span class="tag">Token Optimization</span>
+              <span class="tag">Codex / OpenCode</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="#" class="project-action-link" data-post-id="post-ai-agents">Read Delegation Notes →</a>
+              <a href="https://github.com/the-grognard-codes" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn-sm">
+                Explore Config ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4: the-grognard-codes-dot-com -->
+        <article class="project-card">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon code-icon">WEB</div>
+              <div class="project-titles">
+                <h3>the-grognard-codes-dot-com</h3>
+                <div class="project-subtitle">Static Portfolio, Domain Verification & GCP Host</div>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              The codebase for this website. Designed as a zero-dependency static site optimized for zero-cost hosting on Google Cloud Platform with automated TLS and domain validation.
+            </p>
+
+            <ul class="project-highlights">
+              <li><strong>Zero Build Dependencies</strong>: Plain semantic HTML5, modern CSS Grid/Flexbox, and vanilla JavaScript.</li>
+              <li><strong>Zero-Cost GCP Hosting</strong>: Optimized for Firebase Hosting free tier ($0/mo) or Cloud Run containerization.</li>
+              <li><strong>Automated TLS</strong>: Automatic Let's Encrypt / Google Trust Services certificate renewal for custom domain.</li>
+            </ul>
+
+            <div class="project-tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">Modern CSS</span>
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">GCP</span>
+              <span class="tag">Firebase Hosting</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="#" class="project-action-link" data-post-id="post-domain-gcp">Read Deployment Guide →</a>
+              <a href="https://github.com/the-grognard-codes/the-grognard-codes-dot-com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn-sm">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Technical Blog Section -->
+    <section class="section-wrapper" id="blog">
+      <div class="section-header">
+        <h2>Technical Blog</h2>
+        <p>Articles on AI agent routing, local-first architecture, system refactoring, and cloud delivery.</p>
+      </div>
+
+      <div class="blog-filters">
+        <button class="filter-btn active" data-filter="all">All Articles</button>
+        <button class="filter-btn" data-filter="ai">AI & Agents</button>
+        <button class="filter-btn" data-filter="flutter">Flutter & Mobile</button>
+        <button class="filter-btn" data-filter="retro">Java & Modernization</button>
+        <button class="filter-btn" data-filter="gcp">GCP & Cloud</button>
+      </div>
+
+      <div class="blog-grid">
+
+        <!-- Article 1 -->
+        <article class="blog-card" data-category="ai" data-post-id="post-ai-agents">
+          <div class="blog-meta">
+            <span class="category-badge">AI & Agents</span>
+            <span>•</span>
+            <span>Sep 2026</span>
+            <span>•</span>
+            <span>7 min read</span>
+          </div>
+          <h3>The Grognard's Approach to AI Agents: Routing, Tokens, and Pragmatic Delegation</h3>
+          <p class="blog-excerpt">
+            Why monolithic model prompts burn tokens and hallucinate—and how bounded, specialized subagent roles restore classical software engineering discipline to AI pair programming.
+          </p>
+          <div class="blog-action">Read Article →</div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="blog-card" data-category="flutter" data-post-id="post-realmwise">
+          <div class="blog-meta">
+            <span class="category-badge">Flutter & Mobile</span>
+            <span>•</span>
+            <span>Aug 2026</span>
+            <span>•</span>
+            <span>6 min read</span>
+          </div>
+          <h3>Building Realmwise: Local-First Flutter Architecture for Offline Cataloging</h3>
+          <p class="blog-excerpt">
+            Designing collector-grade cataloging software without vendor lock-in: embedded SQLite, periodic snapshot backups, and conflict-aware Google Drive and OneDrive sync.
+          </p>
+          <div class="blog-action">Read Article →</div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="blog-card" data-category="retro" data-post-id="post-fumbbl">
+          <div class="blog-meta">
+            <span class="category-badge">Java & Modernization</span>
+            <span>•</span>
+            <span>Jul 2026</span>
+            <span>•</span>
+            <span>8 min read</span>
+          </div>
+          <h3>Modernizing FumBBL: Porting a 20-Year-Old Java 8 Codebase to Java 21 & Web</h3>
+          <p class="blog-excerpt">
+            How to migrate a two-decade-old fantasy football engine to Java 21 and Jetty 12 without breaking deterministic game rules or historical league parity.
+          </p>
+          <div class="blog-action">Read Article →</div>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="blog-card" data-category="gcp" data-post-id="post-domain-gcp">
+          <div class="blog-meta">
+            <span class="category-badge">GCP & Cloud</span>
+            <span>•</span>
+            <span>Jun 2026</span>
+            <span>•</span>
+            <span>5 min read</span>
+          </div>
+          <h3>Domain Verification & Zero-Cost Static Hosting on Google Cloud</h3>
+          <p class="blog-excerpt">
+            Architecting ultra-low-maintenance portfolio sites: comparing Firebase Hosting, Cloud Run scale-to-zero, and Cloud Storage with automated Let's Encrypt TLS.
+          </p>
+          <div class="blog-action">Read Article →</div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Engineering Principles Section -->
+    <section class="section-wrapper" id="principles">
+      <div class="principles-card">
+        <div class="section-header" style="margin-bottom: 1.25rem;">
+          <h2>Engineering Principles</h2>
+          <p>Core philosophies governing how software is built, tested, and maintained across these projects.</p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-item">
+            <h4>1. Engineering Discipline Over Novelty</h4>
+            <p>Generative AI is a powerful assistant, not a replacement for sound architecture. Deterministic interfaces, reproducible builds, and regression testing remain non-negotiable.</p>
+          </div>
+          <div class="principle-item">
+            <h4>2. Local-First & Data Sovereignty</h4>
+            <p>Software should operate reliably without an active internet connection. User data belongs in local, open formats with cloud synchronization as an optional layer.</p>
+          </div>
+          <div class="principle-item">
+            <h4>3. Right Tool, Right Model</h4>
+            <p>Avoid burning frontier reasoning tokens on mundane mechanical tasks. Decompose problems into bounded scopes and route them to appropriately sized models.</p>
+          </div>
+          <div class="principle-item">
+            <h4>4. Respect Proven Systems</h4>
+            <p>Legacy systems persist because they have delivered sustained value. When refactoring historic software, preserve deterministic domain rules while modernizing runtime infrastructure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Article Modal Dialog -->
+  <div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content-wrapper">
+      <div class="modal-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span class="category-badge" id="modalCategory">Category</span>
+          <span id="modalDate" style="color: var(--color-text-muted); font-size: 0.85rem;">Date</span>
+          <span style="color: var(--color-stone-mid);">•</span>
+          <span id="modalReadTime" style="color: var(--color-text-muted); font-size: 0.85rem;">Read Time</span>
+        </div>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close article">✕</button>
+      </div>
+      <div class="modal-scrollable-body">
+        <h2 id="modalTitle" style="margin-top: 0;">Article Title</h2>
+        <div id="modalArticleBody">
+          <!-- Article HTML rendered via main.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        The Grognard Codes
+      </div>
+      <ul class="footer-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#principles">Principles</a></li>
+        <li><a href="https://github.com/the-grognard-codes" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+      <div class="footer-copy">
+        The Grognard Codes • Personal engineering portfolio and technical blog • Canonical domain: <code>thegrognardcodes.com</code>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
